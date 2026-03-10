@@ -9,8 +9,6 @@
 - [[프로젝트 구조|프로젝트 구조]]
 - [[공통 UI 요소|공통 UI 요소]]
 - [[배너 (Banner)|배너 (Banner)]]
-- [[문제 해결 과정 (Problem-Solving Process)|문제 해결 과정 (Problem-Solving Process)]]
-- [[리팩토링 기록 (Refactoring Log)|리팩토링 기록 (Refactoring Log)]]
 - [[GitHub & Jira 자동화 워크플로우|GitHub & Jira 자동화 워크플로우]]
 
 ## 문서 상태
